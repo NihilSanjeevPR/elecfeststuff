@@ -1,0 +1,234 @@
+(footprint "0.96\"SH-1106"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "bbd3b7d0-eb5e-4f08-b39f-46cf078e5766")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "0.96\"SH-1106"
+		(at 0 7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "16e812ca-14bd-43a9-9ef3-928eff51364e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f71d82bb-a818-45d7-a4cd-8f7a5418fb77")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91a31a12-b303-4076-a73b-cc6e0767591f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12813e16-3199-486e-8f6d-cdbbd839fecf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -14 -13.5)
+		(end 13.5 -13.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0063886c-9b55-421a-ae1b-4c6cca0574f8")
+	)
+	(fp_line
+		(start -14 14)
+		(end -14 -13.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a5ceca7d-3584-466b-a0e4-fe1807bb33db")
+	)
+	(fp_line
+		(start 13.5 -13.5)
+		(end 13.5 14)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1bd1d45c-54e6-499e-8bbb-91eb4fdb7172")
+	)
+	(fp_line
+		(start 13.5 14)
+		(end -14 14)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "50c621df-9a7f-42d6-89fd-fe8987d30730")
+	)
+	(fp_text user "GND"
+		(at 5 -6 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "18232c05-b604-4abc-af5a-ef1af02281d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "SCL"
+		(at -1 -6 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "26f3576f-9171-4c72-8ff3-5d4e4b7bd67c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "SDA"
+		(at 2 -6 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "83caa62c-e508-4fde-bf4b-a9044544d77c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "VCC"
+		(at -4 -6 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "aba87285-1c7a-447a-92dd-750595480514")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0c25aa5a-cc66-4431-9cbb-878529e8e286")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -4.08 -10.5)
+		(size 1.524 1.524)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bd534ddc-94b1-4f67-a51f-f6e97f24b269")
+	)
+	(pad "2" thru_hole oval
+		(at -1.54 -10.5)
+		(size 1.7 2.2)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "15514ba3-9761-4791-8080-6f97b6eecfd7")
+	)
+	(pad "3" thru_hole oval
+		(at 1 -10.5)
+		(size 1.7 2.2)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "81546537-3316-4529-912d-c7b58924b430")
+	)
+	(pad "4" thru_hole oval
+		(at 3.54 -10.5)
+		(size 1.7 2.2)
+		(drill 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c6126fac-5042-42db-a3b8-dba11e82f5ed")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layer "F.SilkS")
+		(uuid "f65cd4b9-a3b4-4172-b2a1-9a748f956a00")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads not_allowed)
+			(copperpour allowed)
+			(footprints not_allowed)
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -14 -13.5) (xy 13.5 -13.5) (xy 13.5 14) (xy -14 14)
+			)
+		)
+	)
+)
